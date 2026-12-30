@@ -1,0 +1,49 @@
+processor,case,outcome,citation,bibliography,diagnostic
+js,control,PASS,Smith et al.,Smith et al.,
+js,custom-empty,PASS,Smith,Smith et al.,
+js,undefined,ERROR,,,TypeError: Cannot read properties of undefined (reading 'strings')
+js,standard-empty,PASS,Smith,Smith et al.,
+js,custom-xyz,PASS,Smith XYZ,Smith et al.,
+js,standard-xyz,PASS,Smith XYZ,Smith et al.,
+js,other-locale-term,ERROR,,,TypeError: Cannot read properties of undefined (reading 'strings')
+js,empty-terms,ERROR,,,TypeError: Cannot read properties of undefined (reading 'strings')
+py,control,PASS,Smith et al.,Smith et al.,
+py,custom-empty,PASS,Smith,Smith et al.,XML file didn't pass schema validation:
+py,undefined,PASS,Smith,Smith et al.,XML file didn't pass schema validation:
+py,standard-empty,PASS,Smith,Smith et al.,
+py,custom-xyz,PASS,Smith XYZ,Smith et al.,XML file didn't pass schema validation:
+py,standard-xyz,PASS,Smith XYZ,Smith et al.,
+py,other-locale-term,PASS,Smith,Smith et al.,XML file didn't pass schema validation:
+py,empty-terms,PASS,Smith,Smith et al.,XML file didn't pass schema validation:
+pandoc,control,PASS,Smith et al.,Smith et al.,
+pandoc,custom-empty,PASS,Smith,Smith et al.,
+pandoc,undefined,PASS,Smith,Smith et al.,
+pandoc,standard-empty,PASS,Smith,Smith et al.,
+pandoc,custom-xyz,PASS,Smith XYZ,Smith et al.,
+pandoc,standard-xyz,PASS,Smith XYZ,Smith et al.,
+pandoc,other-locale-term,PASS,Smith,Smith et al.,
+pandoc,empty-terms,PASS,Smith,Smith et al.,
+typst,control,PASS,Smith et al.,Smith et al.,
+typst,custom-empty,ERROR,,,failed to load CSL style (Deserialization error occured at `locale[0].terms.term[0].@name`)
+typst,undefined,ERROR,,,failed to load CSL style (Deserialization error occured at `macro[0].$value[0].names.$value[1].et-al.@term`)
+typst,standard-empty,PASS,Smith,Smith et al.,
+typst,custom-xyz,ERROR,,,failed to load CSL style (Deserialization error occured at `locale[0].terms.term[0].@name`)
+typst,standard-xyz,PASS,Smith XYZ,Smith et al.,
+typst,other-locale-term,ERROR,,,failed to load CSL style (Deserialization error occured at `macro[0].$value[0].names.$value[1].et-al.@term`)
+typst,empty-terms,ERROR,,,failed to load CSL style (Deserialization error occured at `locale[0].terms`)
+java,control,PASS,Smith et al.,Smith et al.,
+java,custom-empty,PASS,Smith,Smith et al.,
+java,undefined,PASS,Smith,Smith et al.,
+java,standard-empty,PASS,Smith,Smith et al.,
+java,custom-xyz,PASS,Smith XYZ,Smith et al.,
+java,standard-xyz,PASS,Smith XYZ,Smith et al.,
+java,other-locale-term,PASS,Smith,Smith et al.,
+java,empty-terms,PASS,Smith,Smith et al.,
+php,control,PASS,Smith et al.,Smith et al.,
+php,custom-empty,PASS,Smith,Smith et al.,
+php,undefined,PASS,Smith,Smith et al.,
+php,standard-empty,PASS,Smith,Smith et al.,
+php,custom-xyz,PASS,Smith XYZ,Smith et al.,
+php,standard-xyz,PASS,Smith XYZ,Smith et al.,
+php,other-locale-term,PASS,Smith,Smith et al.,
+php,empty-terms,PASS,Smith,Smith et al.,

@@ -1,0 +1,9 @@
+style,valid_csl_1_0_2
+control.csl,True
+custom-empty.csl,False
+custom-xyz.csl,False
+empty-terms.csl,False
+other-locale-term.csl,False
+standard-empty.csl,True
+standard-xyz.csl,True
+undefined.csl,False

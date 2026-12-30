@@ -1,0 +1,9 @@
+/pythonlibs/
+/node_modules/
+/jars/
+/vendor/
+/results.csv
+__pycache__/
+*.class
+.venv/
+.DS_Store

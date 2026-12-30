@@ -1,0 +1,4 @@
+citeproc-py==0.13.2
+lxml==6.2.1
+pypandoc_binary==1.17
+typst==0.15.2

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text">
+  <info>
+    <title>Selective et al. demonstration</title>
+    <id>http://www.zotero.org/styles/selected-et-al-demo</id>
+    <updated>2026-12-30T12:00:00Z</updated>
+  </info>
+  <locale xml:lang="en">
+    <terms><term name="and others"></term></terms>
+  </locale>
+  <macro name="short-author">
+    <names variable="author">
+      <name form="short"/>
+      <et-al term="et-al-nope"/>
+    </names>
+  </macro>
+  <citation et-al-min="3" et-al-use-first="1">
+    <layout><text macro="short-author"/></layout>
+  </citation>
+  <bibliography et-al-min="3" et-al-use-first="1">
+    <layout><names variable="author"><name form="short"/></names></layout>
+  </bibliography>
+</style>
